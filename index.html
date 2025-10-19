@@ -4,8 +4,8 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <script src="https://kit.fontawesome.com/yourcode.js" crossorigin="anonymous"></script>
     <link rel="stylesheet" href="index.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
     <title>My Portfolio</title>
 
 </head>
@@ -53,14 +53,13 @@
     </section>
 
     <section class="description">
-        <div class="description-text">
-            <p class="description-par">
+        <div class="description-content">
+            <p>
                 Hello! I'm Chukwubuikem , a web developer with vision to create responsive and user friendly
                 applications that will be used on a daily basis.
             </p>
-            <div class="description-img">
-                <img src="./assets/about-img.jpg" alt="about-img">
-            </div>
+
+            <img src="./assets/about-img.jpg" alt="about-img">
         </div>
     </section>
 
@@ -70,18 +69,41 @@
         </h2>
 
         <div class="project-cards">
-            <div class="project-card"></div>
-            <div class="project-card"></div>
-            <div class="project-card"></div>
+            <div class="project-card">
+                <img src="./assets/img1.jpg" alt="about-img">
+            </div>
+            <div class="project-card">
+                <img src="./assets/img3.jpg" alt="about-img">
+            </div>
+            <div class="project-card">
+                <img src="./assets/img5.jpg" alt="about-img">
+            </div>
         </div>
     </section>
-<!--Html Form Section -->
-    <section class="form">
-        <div class="form-element">
-            <div class="form-element-placeholder"></div>
-        </div>
+    <!--Html Form Section -->
+    <section class="forms">
         <div class="form-element-sign">
             <h2>Sign Up Today Now!</h2>
+            <p class="form-element-par">
+                Join our community to stay updated with the latest news and exclusive offers.
+            </p>
+            <form class="form-element-inputs">
+
+                <label for="fullname">Full Name: </label>
+                <div class="fullname-input">
+                    <input type="text" required>
+                </div>
+
+                <label for="email">Email: </label>
+                <div class="email-input">
+                    <input type="email" required>
+                </div>
+
+                <div class="submit-button">
+                    <button type="submit">Sign Up</button>
+                </div>
+
+            </form>
         </div>
     </section>
 
@@ -91,7 +113,12 @@
                 <div class="footer-text">
                     Made by chukwubuikem
                 </div>
-                <div class="footer-icons"></div>
+                <div class="footer-icons">
+                    <a href="#" class="fa fa-facebook"></a>
+                    <a href="#" class="fa fa-twitter"></a>
+                    <a href="#" class="fa fa-instagram"></a>
+                    <a href="#" class="fa fa-linkedin"></a>
+                </div>
             </footer>
     </section>
 </body>
